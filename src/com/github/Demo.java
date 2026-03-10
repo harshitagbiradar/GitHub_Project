@@ -2,9 +2,9 @@ package com.github;
 
 public class Demo {
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
-
+	void disp()
+	{
+		System.out.println();
 	}
 
 }
