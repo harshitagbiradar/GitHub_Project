@@ -4,7 +4,7 @@ public class Demo {
 
 	void disp()
 	{
-		System.out.println();
+		System.out.println("Hello");
 	}
 
 }
